@@ -15,7 +15,7 @@ class Pagination extends React.Component {
             pageNo: prevState.pageNo + 1,
           }
         }
-        return pageNo
+        return prevState
       },
       () => {
         const {pageNo} = this.state
@@ -33,7 +33,7 @@ class Pagination extends React.Component {
             pageNo: prevState.pageNo - 1,
           }
         }
-        return pageNo
+        return prevState
       },
       () => {
         const {pageNo} = this.state
